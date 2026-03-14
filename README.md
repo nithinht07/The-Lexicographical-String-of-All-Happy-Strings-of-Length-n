@@ -1,0 +1,1 @@
+# The-Lexicographical-String-of-All-Happy-Strings-of-Length-n
